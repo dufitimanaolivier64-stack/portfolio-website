@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Olivier Dufitimana | Portfolio</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:linear-gradient(135deg,#eaf4ff,#f9fbff);
+    color:#1a1a1a;
+}
+
+/* NAVIGATION */
+nav{
+    position:fixed;
+    width:100%;
+    top:0;
+    backdrop-filter:blur(10px);
+    background:rgba(0,123,255,0.85);
+    padding:18px 0;
+    text-align:center;
+    z-index:1000;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 25px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#cce6ff;
+}
+
+/* HERO */
+header{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:linear-gradient(135deg,#007BFF,#004aad);
+    color:white;
+    padding:20px;
+}
+
+header h1{
+    font-size:55px;
+    font-weight:700;
+}
+
+header h2{
+    margin:15px 0;
+    font-weight:400;
+}
+
+.hero-btn{
+    margin-top:20px;
+    padding:14px 30px;
+    border:none;
+    border-radius:30px;
+    background:white;
+    color:#007BFF;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.hero-btn:hover{
+    transform:scale(1.1);
+}
+
+/* SECTIONS */
+section{
+    padding:120px 20px;
+    max-width:1000px;
+    margin:auto;
+    opacity:0;
+    transform:translateY(40px);
+    transition:1s ease;
+}
+
+section.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+h3{
+    color:#007BFF;
+    margin-bottom:30px;
+    font-size:32px;
+    font-weight:600;
+}
+
+/* GLASS CARD */
+.glass{
+    background:rgba(255,255,255,0.7);
+    padding:40px;
+    border-radius:20px;
+    backdrop-filter:blur(12px);
+    box-shadow:0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* SKILLS */
+.skills-container{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.skill-box{
+    background:linear-gradient(135deg,#007BFF,#0056b3);
+    color:white;
+    padding:12px 22px;
+    border-radius:30px;
+    transition:0.3s;
+}
+
+.skill-box:hover{
+    transform:translateY(-8px);
+}
+
+/* CONTACT */
+.contact a{
+    display:inline-block;
+    margin:10px 10px 10px 0;
+    padding:14px 25px;
+    background:linear-gradient(135deg,#007BFF,#004aad);
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:500;
+    transition:0.3s;
+}
+
+.contact a:hover{
+    transform:scale(1.08);
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:40px;
+    background:#007BFF;
+    color:white;
+    margin-top:60px;
+}
+
+@media(max-width:768px){
+    header h1{
+        font-size:32px;
+    }
+    .skills-container{
+        flex-direction:column;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<header id="home">
+    <h1>Olivier Dufitimana</h1>
+    <h2>Climate & Technology Student</h2>
+    <p>Passionate about sustainability and technology.</p>
+    <button class="hero-btn" onclick="document.getElementById('contact').scrollIntoView()">Contact Me</button>
+</header>
+
+<section id="about">
+    <div class="glass">
+        <h3>About Me</h3>
+        <p>
+            I am pursuing a Bachelor's Degree in Business Information Technology.
+            I am passionate about technology and finding innovative business solutions
+            through digital marketing and e-commerce. I aim to combine sustainability
+            and technology to create impactful and forward-thinking solutions.
+        </p>
+    </div>
+</section>
+
+<section id="skills">
+    <div class="glass">
+        <h3>Skills</h3>
+        <div class="skills-container">
+            <div class="skill-box">HTML</div>
+            <div class="skill-box">Digital Marketing</div>
+            <div class="skill-box">Data Analysis</div>
+            <div class="skill-box">Microsoft Office</div>
+            <div class="skill-box">Graphic Design</div>
+            <div class="skill-box">Programming Languages</div>
+            <div class="skill-box">Social Media Management</div>
+            <div class="skill-box">Leadership</div>
+            <div class="skill-box">Communication</div>
+            <div class="skill-box">Problem-solving</div>
+            <div class="skill-box">Teamwork</div>
+            <div class="skill-box">Critical Thinking</div>
+            <div class="skill-box">Decision Making</div>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <div class="glass">
+        <h3>Contact Me</h3>
+        <a href="mailto:dufitimanaolivier64@gmail.com">Email</a>
+        <a href="https://wa.me/250788955357" target="_blank">WhatsApp</a>
+        <a href="https://instagram.com/olivier_dufitiman" target="_blank">Instagram</a>
+        <a href="https://www.facebook.com/profile.php?id=61578024493482" target="_blank">Facebook</a>
+    </div>
+</section>
+
+<footer>
+    © 2026 Olivier Dufitimana | Premium Portfolio
+</footer>
+
+<script>
+const sections = document.querySelectorAll("section");
+window.addEventListener("scroll", () => {
+    sections.forEach(sec => {
+        const offset = sec.offsetTop - 400;
+        if(window.scrollY > offset){
+            sec.classList.add("show");
+        }
+    });
+});
+</script>
+
+</body>
+</html>
